@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>space-flight</title>
+  </head>
+  <body>
+    <div id="app" class="canvas-container"></div>
+    <div class="ui-overlay">
+      <div class="score-health">
+        <span id="score" class="ui-score">0</span>
+        <span id="health" class="ui-health">100</span>
+      </div>
+    </div>
+    <div id="game-over" class="game-over-overlay">
+      <div class="game-over-content">
+        <h1>Game Over</h1>
+        <p>Final Score: <span id="final-score">0</span></p>
+        <button onclick="location.reload()">Restart</button>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
